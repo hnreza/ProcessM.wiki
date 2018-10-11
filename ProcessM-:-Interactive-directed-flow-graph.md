@@ -1,6 +1,7 @@
 # ProcessM : Interactive directed flow graph
 This  R-powered custom visual generates the directed flow graph with interactive path and activity filtering on the loaded data set. The output visual is interactive that means after the process model is created you can select, drag and move, cluster each of activity nodes of it. Some attractive features are visualized [here](https://github.com/hnreza/ProcessM/wiki/Visual-samples-for-the-features-of-ProcessM-:-Interactive-directed-flow-graph).
 
+## Dragging fields into the visual custom data field slot
 The loaded data set in Power BI should have basic following attributes of event log for process mining:
 ### 1. CaseId
 
@@ -11,6 +12,7 @@ This field is also mandatory and according to the process mining literature, it 
 
 ### 3. Timestamp
 This field is also mandatory and according to the process mining literature, it records the execution time of a specific activity related to a specific case. The data type of this field can be numeric or timestamp. Notably, any ordering of integer value such series is also acceptable.
+> Be careful! Typically, CaseId, Activity, and Timestamp should be set as "Don't summarize" ![](https://raw.githubusercontent.com/hnreza/ProcessM/master/Dont%20summarize.jpg) in order to be considered as row based granularity > 
 
 ### 4. Filtering field
 This field is optional. When this field is empty, one activity from the list of all activities in the top left side of the output visual can be chosen and then just the selected activity is enabled and the others become transparent. By filling this field by any other related attribute such as resource instead, the related activity/activities is is enabled and the others become transparent.
