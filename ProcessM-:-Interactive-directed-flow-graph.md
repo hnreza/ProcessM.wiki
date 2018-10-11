@@ -12,7 +12,7 @@ This field is also mandatory and according to the process mining literature, it 
 
 ### 3. Timestamp
 This field is also mandatory and according to the process mining literature, it records the execution time of a specific activity related to a specific case. The data type of this field can be numeric or timestamp. Notably, any ordering of integer value such series is also acceptable.
-> Be careful! Typically, CaseId, Activity, and Timestamp should be set as "Don't summarize" ![](https://raw.githubusercontent.com/hnreza/ProcessM/master/Dont%20summarize.jpg) in order to be considered as row based granularity > 
+> Be careful! Typically, CaseId, Activity, and Timestamp should be set as "Don't summarize" ![](https://raw.githubusercontent.com/hnreza/ProcessM/master/Dont%20summarize.jpg) in order to be considered as row based granularity. 
 
 ### 4. Filtering field
 This field is optional. When this field is empty, one activity from the list of all activities in the top left side of the output visual can be chosen and then just the selected activity is enabled and the others become transparent. By filling this field by any other related attribute such as resource instead, the related activity/activities is is enabled and the others become transparent.
