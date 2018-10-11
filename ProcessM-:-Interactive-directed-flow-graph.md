@@ -1,5 +1,5 @@
 # ProcessM : Interactive directed flow graph
-This  R-powered custom visual generates the directed flow graph with interactive path and activity filtering on the loaded data set. The output visual is interactive that means after the process model is created you can select, drag and move, cluster each of activity nodes of it. At the end of this page, these features are mentioned. Some attractive features are visualized [here](https://github.com/hnreza/ProcessM/wiki/Visual-samples-for-the-features-of-ProcessM-:-Interactive-directed-flow-graph).
+This  R-powered custom visual generates the directed flow graph with interactive path and activity filtering on the loaded data set. The output visual is interactive that means after the process model is created you can select, drag and move, cluster each of activity nodes of it. Some attractive features are visualized [here](https://github.com/hnreza/ProcessM/wiki/Visual-samples-for-the-features-of-ProcessM-:-Interactive-directed-flow-graph).
 
 The loaded data set in Power BI should have basic following attributes of event log for process mining:
 ### 1. CaseId
