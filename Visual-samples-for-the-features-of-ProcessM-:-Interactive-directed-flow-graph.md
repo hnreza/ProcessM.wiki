@@ -1,4 +1,4 @@
-In this page you can find some visual samples of features provided in the Interactive directed flow graph custom visual of ProcessM package. These images are related to the sample Power BI project that you can download it [here](https://github.com/hnreza/ProcessM/blob/master/ProcessM.pbix):
+In this page you can find some visual samples of features provided in the Interactive directed flow graph custom visual of ProcessM package. These images are related to the sample Power BI project that you can visit it on web from [here](https://app.powerbi.com/view?r=eyJrIjoiMzUyZDAyMmQtYjRjNC00YTYwLWFiOGQtMzVmZmNmYWYyMWFkIiwidCI6ImM0ZDAyZmZlLTRlYTctNDViZC1iYTcwLTg5OWM3NTVkOGNhYiIsImMiOjl9) and download its Power BI project(.pbix format) from [this page](https://github.com/hnreza/ProcessM/blob/master/ProcessM.pbix):
 
 ## 1. Using "Filtering field"
 Here, resource attribute of loaded [sample event log](http://www.processmining.org/_media/tutorial/repairexample.zip) is used for "Filtering field" of graph:
