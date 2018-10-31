@@ -3,3 +3,7 @@ In this page you can find some visual samples of features provided in the Intera
 ## 1. Using "Activity selecting"
 On the output visual graph, when your mouse entered in each activity node, the process model is filtered and only related activities with depth one are enabled and the depth two related activities become semi-transparent and others are faded:
 ![Activity selecting](https://raw.githubusercontent.com/hnreza/ProcessM/master/Activity%20selecting.jpg)
+
+## 2. Highlight node activity
+On the process model output graph, you can click on each node to be highlighted in yellow color if an emphasis is required:
+![Highlighted activity node](https://raw.githubusercontent.com/hnreza/ProcessM/master/Highlighted%20activity%20node.jpg) 
