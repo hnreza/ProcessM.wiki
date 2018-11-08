@@ -9,6 +9,6 @@ Download and use it, I hope you enjoy process mining with this simple tool via [
 
 ### ProcessM : Basic interactive directed flow graph
 Here, you can read the helpful guide for using ProcessM package
-   * Introduction of [ProcessM : Basic interactive directed flow graph](https://github.com/hnreza/ProcessM/wiki/ProcessM-:-Basic-interactive-directed-flow-graph)
+   * Introduction of [BIpm: Key Combination of BI and Process Mining](https://github.com/hnreza/ProcessM/wiki/BIpm:-Key-Combination-of-BI-and-Process-Mining#bipm-key-combination-of-bi-and-process-mining)
    * Visual samples of provided [features of ProcessM : Basic interactive directed flow graph](https://github.com/hnreza/ProcessM/wiki/Visual-samples-for-the-features-of-ProcessM-:-Basic-interactive-directed-flow-graph)
    * [Sample Demo](https://app.powerbi.com/view?r=eyJrIjoiMzUyZDAyMmQtYjRjNC00YTYwLWFiOGQtMzVmZmNmYWYyMWFkIiwidCI6ImM0ZDAyZmZlLTRlYTctNDViZC1iYTcwLTg5OWM3NTVkOGNhYiIsImMiOjl9): You can view this sample project on web and its event log can be download from [here](http://www.processmining.org/_media/tutorial/repairexample.zip). Additionally, you can get its project(.pbix format) from [here](https://github.com/hnreza/ProcessM/blob/master/ProcessM.pbix).
