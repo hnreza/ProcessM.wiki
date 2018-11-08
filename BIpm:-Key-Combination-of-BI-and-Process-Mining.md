@@ -1,5 +1,5 @@
 # BIpm: Key Combination of BI and Process Mining
-This  R-powered custom visual generates the directed flow graph with interactive path on the loaded data set. The output visual is interactive that means after the process model is created you can select, drag and move activity nodes easily. Some attractive features are visualized [here](https://github.com/hnreza/ProcessM/wiki/Visual-samples-for-the-features-of-ProcessM-:-Basic-interactive-directed-flow-graph).
+This  R-powered custom visual generates the directed flow graph with an interactive path on the loaded data set. The output visual is interactive that means after the process model is created you can select, drag and move activity nodes easily. Some attractive features are visualized [here](https://github.com/hnreza/ProcessM/wiki/Visual-samples-for-the-features-of-BIpm:-Key-Combination-of-BI-and-Process-Mining).
 
 ## Dragging fields into the visual custom data field slot
 The loaded data set in Power BI should have basic following attributes of the event log for process mining:
